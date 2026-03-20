@@ -1,0 +1,268 @@
+/* css Zen Garden submission 104 - 'Invitation', by Brad Dailey, http://bradleyboy.com/ */
+/* css released under Creative Commons License - http://creativecommons.org/licenses/by-nc-sa/1.0/  */
+/* All associated graphics copyright 2004, Brad Dailey */
+/* Added: May 31st, 2004 */
+
+/* IMPORTANT */
+/* This design is not a template. You may not reproduce it elsewhere without the 
+   designer's written permission. However, feel free to study the CSS and use 
+   techniques you learn from it elsewhere. */
+
+
+body {
+	background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(../BG4.gif);
+	margin:0;
+	padding:0;
+	font: 13px/16px arial; 
+	text-align:center;
+	color: rgb(249, 248, 248);
+	filter: brightness(100%);
+	}
+
+p:nth-child(2) {
+	margin-top:20px;
+	}
+	
+p { margin-left:0px;
+	}
+		
+a {
+	color:#cfe8a9;
+	}
+	
+a:hover {
+	color:#ffffff;
+	}
+
+h1 {
+	background: url(../head2.jpg);
+	width:700px;
+	height:200px;
+	margin:20px 0 0 0;
+	padding:0;
+
+	text-indent: 100%;
+	white-space: nowrap;
+	overflow: hidden;
+	}
+
+h2 {
+	display:none;
+	}
+
+.page-wrapper {
+	position:relative;
+	width:750px;
+	margin:0 auto 0;
+	padding:0;
+	text-align:justify;
+	}
+
+.summary {
+	text-align:center;
+	font-style:italic;
+	color:#f7fef7;
+	width:500px;
+	margin:0 105px 0;
+	font-size:13px;
+	}
+	
+.summary a {
+	color:#09af09;
+	}
+	
+.summary a:hover {
+	color:#fbfffc;
+	}
+
+.summary p:first-child {
+	margin-top:8px;
+	margin-bottom:0;
+	}
+	
+.summary p:last-child {
+	margin-top: 5px;
+	}
+	
+.summary p {
+	margin-left:0;
+	}
+	
+.preamble {
+	width:450px;
+	margin-top:20px;
+	}
+	
+.preamble h3 {
+	background:transparent url(../1.png) no-repeat;
+	height:75px;
+	margin:0;
+	padding:0;
+
+	text-indent: 100%;
+	white-space: nowrap;
+	overflow: hidden;
+	}
+	
+.explanation h3 {
+	background:transparent url(../2.png) no-repeat;
+	height:75px;
+	margin:0;
+	padding:0;
+
+	text-indent: 100%;
+	white-space: nowrap;
+	overflow: hidden;
+	}
+		
+.supporting {
+	width:450px;
+	margin-top:15px;
+	}
+	
+.participation h3 {
+	background:transparent url(../3.png) no-repeat;
+	height:75px;
+	margin:0;
+	padding:0;
+
+	text-indent: 100%;
+	white-space: nowrap;
+	overflow: hidden;
+	}
+	
+.benefits h3 {
+	background:transparent url(../4.png)no-repeat;
+	height:75px;
+	margin:0;
+	padding:0;
+
+	text-indent: 100%;
+	white-space: nowrap;
+	overflow: hidden;
+	}
+	
+.requirements h3 {
+	background:transparent url(../5.png) no-repeat;
+	height:75px;
+	margin:0;
+	padding:0;
+
+	text-indent: 100%;
+	white-space: nowrap;
+	overflow: hidden;
+	}
+	
+.sidebar {
+	position:absolute;
+	top:310px;
+	left:50%;
+	margin-left:112px;
+	width:240px;
+	background: url(side_02.gif) repeat-y;
+	text-align:left;
+	}
+	
+.design-selection h3 {
+	background:transparent url(../01.png)no-repeat center;
+	height:50px;
+	margin:0;
+	padding:0;
+
+	text-indent: 100%;
+	white-space: nowrap;
+	overflow: hidden;
+	}
+
+.design-selection ul,
+.design-archives ul, 
+.zen-resources ul {
+	list-style:none;
+	margin:12px 0 0 0;
+	padding:0 18px 0 18px;
+}
+
+.design-selection ul li,
+.design-archives ul li, 
+.zen-resources ul li {
+padding:0 0 0 16px;
+margin: 0 0 12px 5px;
+background: url(../o.jpg) no-repeat 0 2px;
+}
+
+.design-archives a, 
+.zen-resources a {
+	font-weight:bold;
+	}
+
+.design-selection a:hover,
+.design-archives a:hover,
+.zen-resources a:hover {
+	color:#4707ea;
+}
+
+.design-selection a {
+	display:block;
+	margin-bottom:5px;
+	font-weight:bold;
+	}
+	
+.design-selection a.designer-name {
+	display:inline;
+	text-decoration:none;
+	color:#049c0e;
+	border:0;
+	font-weight:normal;
+	}
+	
+.design-selection a.designer-name:hover {
+	color:#10ed35;
+	text-decoration:none;
+	border:0;
+}
+	
+.zen-resources {
+	background: url(side_03.gif) no-repeat bottom right;
+	padding-bottom:10px;
+}
+
+.zen-resources h3 {
+	background:transparent url(../res.png)no-repeat center;
+	height:40px;
+	margin:0;
+	padding:0;
+
+	text-indent: 100%;
+	white-space: nowrap;
+	overflow: hidden;
+	}
+	
+.design-archives h3 {
+	display:none;
+	}
+	
+footer {
+	text-align:center;
+	padding-bottom:10px;
+	}
+	
+footer a {
+	text-decoration:none;
+	font-weight:bold;
+	}
+	
+footer a:hover {
+	text-decoration:underline;
+	color:#fbeeee;
+	}
+	
+.extra1 {
+	position:absolute;
+	top:1215px;
+	width:490px;
+	height: 800px;
+	background-image: url(../k.gif);
+	background-repeat: no-repeat;
+	left:50%;
+	margin-left:115px
+	}
